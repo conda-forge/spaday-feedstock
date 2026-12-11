@@ -1,5 +1,5 @@
 context:
-  version: "0.14.5"
+  version: "0.14.6"
 
 package:
   name: spaday
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday/spaday-${{ version }}.tar.gz
-  sha256: a170a505fe35c6aa51c8830f8b92f6bf70587555e134a1d6973aee28fa5e4b83
+  sha256: 14ff27c6d87055eb7c622d53856df691a671c8e7c262fa4ec97dc5c67c1cb3c2
 
 build:
   number: 0
@@ -40,7 +40,7 @@ requirements:
     - ${{ stdlib("c") }}
     - ${{ compiler('rust') }}
     - rust-std-wasm32-unknown-unknown
-    - wasm-bindgen-cli ==0.2.129
+    - wasm-bindgen-cli ==0.2.130
     - cargo-bundle-licenses
     - if: linux
       then:
